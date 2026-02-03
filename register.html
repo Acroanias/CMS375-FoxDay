@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register for Fox Day Event</title>
+</head>
+<body>
+
+<header>
+    <h1>Fox Day Event Registration</h1>
+    <p><a href="index.html">Home</a> | <a href="events.php">View Events</a></p>
+</header>
+
+<main>
+    <form action="process.php" method="POST">
+
+        <label>Student Name:</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Select an Event:</label><br>
+        <select name="event">
+            <option value="">-- Choose an Event --</option>
+            <option>Mystery Destination Bus Ride</option>
+            <option>Fox Day Picnic & Lemonade</option>
+            <option>Campus Clue Hunt: Find the Fox</option>
+            <option>Fox Ears Photo Booth</option>
+        </select><br><br>
+
+        <label>Year:</label><br>
+        <select name="year">
+            <option>Freshman</option>
+            <option>Sophomore</option>
+            <option>Junior</option>
+            <option>Senior</option>
+        </select><br><br>
+
+        <label>What are you most excited about?</label><br>
+        <textarea name="message"></textarea><br><br>
+
+        <label>
+            <input type="checkbox" name="secret" value="yes">
+            I promise to keep the Fox Day surprise secret!
+        </label><br><br>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+</main>
+
+<footer>
+    <p>Fox Day spirit lives on!</p>
+</footer>
+
+</body>
+</html>
